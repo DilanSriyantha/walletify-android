@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Walletify</string>
+    <string name="loading_caption">Loading...</string>
+    <string name="no_internet_caption">No Internet</string>
+</resources>
